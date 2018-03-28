@@ -5,8 +5,8 @@ This is for my personal use. Just a collection of responses for common server is
 `ERROR: for app_nginx_1  Cannot restart container`
 
 ```bash
-docker ps -a
+dc ps -a
 # get the id for nginx
 docker rm $id
-docker up -d
+dc up -d
 ```
