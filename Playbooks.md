@@ -1,0 +1,1 @@
+This is for my personal use. Just a collection of responses for common server issues.
